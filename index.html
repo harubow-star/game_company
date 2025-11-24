@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Story Games</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <!-- header section -->
+    <header class="header">
+        <div class="logo-title">
+            <h2>Story Games</h2>
+        </div>
+        <div>
+            <img src="./images/book-close.png" alt="" class="book-close-btn">
+        </div>
+    </header>
+
+    <!-- hero section -->
+    <section class="hero">
+        <div class="title">
+            <h1>Another World</h1>
+            <h3>〜Fantasy Story〜</h3>
+        </div>
+    </section>
+
+    <!-- Game Lineup -->
+    <section class="lineup">
+        <h2>ゲームラインナップ</h2>
+        <h3>今週のゲーム売り上げ</h3>
+        <div class="lineup-list">
+            <div class="lineup-child 1">
+                <img src="./images/another-world.jpg" alt="">
+                <h3 class="lineup-child-title">Another World</h3>
+                <p class="lineup-child-comment">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nostrum,
+                    facilis.</p>
+                <button>Shop</button>
+            </div>
+            <div class="lineup-child 1">
+                <img src="./images/butterfly.jpg" alt="">
+                <h3 class="lineup-child-title">Butterfly Effect</h3>
+                <p class="lineup-child-comment">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nostrum,
+                    facilis.</p>
+                <button>Shop</button>
+            </div>
+            <div class="lineup-child 1">
+                <img src="./images//heaven-story.jpg" alt="">
+                <h3 class="lineup-child-title">Heaven Story</h3>
+                <p class="lineup-child-comment">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nostrum,
+                    facilis.</p>
+                <button>Shop</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Company Infomation -->
+    <section class="information">
+        <div class="company-text">
+            <h2>会社情報</h2>
+            <h3 class="story-text">「物語がすべて」を信念に活動しているStoryGames. <br>
+                その作品には人を魅了する力を持っており<br>
+                日本にとどまらずに世界中でプレイされているのが特徴
+            </h3>
+        </div>
+        <h3 class="this-year">今年リリースしたAnother Worldは世界中を席巻し<br>
+            さらなるStoryGamesの魅力を広げている・・・</h3>
+    </section>
+
+    <!-- device list -->
+    <section class="device-list">
+        <div class="device-list-box">
+            <div class="device-title">
+                <h2>対応機種</h2>
+                <h2>対応機種・ハード一覧</h2>
+            </div>
+            <div class="device-img-list">
+                <a class="card" href="#" aria-label="Nintendo Switch">
+                    <img src="./images/nintendo-switch.jpg" alt="Nintendo Switch">
+                    <div class="overlay">
+                        <h4>Nintendo Switch</h4>
+                    </div>
+                </a>
+                <a class="card" href="#" aria-label="PlayStation">
+                    <img src="./images/ps4.jpg" alt="PlayStation">
+                    <div class="overlay">
+                        <h4>PlayStation</h4>
+                    </div>
+                </a>
+                <a class="card" href="#" aria-label="PC/Stream">
+                    <img src="./images/pc-game.jpg" alt="PC/Stream">
+                    <div class="overlay">
+                        <h4>PC/Stream</h4>
+                    </div>
+                </a>
+                <a class="card" href="#" aria-label="X-BOX">
+                    <img src="./images/x-box.jpg" alt="X-BOX">
+                    <div class="overlay">
+                        <h4>X-BOX</h4>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- contact -->
+    <section class="contact">
+        <div class="contact-title">
+            <h3>お問い合わせ</h3>
+        </div>
+        <form action="" method="get" class="form">
+            <div class="form-name form-text">
+                <input type="text" name="name" id="name" placeholder="FullName" required />
+            </div>
+            <div class="form-email form-text">
+                <input type="email" name="email" id="email" placeholder="Email" required />
+            </div>
+            <div class="form-tel form-text">
+                <input type="tel" name="tel" id="tel" placeholder="TEL" required />
+            </div>
+            <div class="form-message">
+                <textarea name="message" id="message" placeholder="Message" rows="5" cols="33" required></textarea>
+            </div>
+            <button class="btn">送信</button>
+        </form>
+
+    </section>
+
+
+
+    <script src="main.js"></script>
+</body>
+
+</html>
